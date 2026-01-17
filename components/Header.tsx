@@ -10,13 +10,11 @@ const Header: React.FC = () => {
             <div className="size-8 bg-primary rounded flex items-center justify-center text-white">
               <span className="material-symbols-outlined text-xl">account_balance</span>
             </div>
-            <h2 className="text-primary text-xl font-bold tracking-tight font-serif">Heritage Center</h2>
+            <h2 className="text-primary text-xl font-bold tracking-tight font-serif">PILARES Martires del 10 de junio</h2>
           </div>
           <nav className="hidden md:flex items-center gap-6">
-            <a className="text-sm font-semibold hover:text-primary transition-colors cursor-pointer" href="#">Home</a>
             <a className="text-sm font-semibold text-primary border-b-2 border-accent-gold cursor-pointer" href="#">Catalog</a>
             <a className="text-sm font-semibold hover:text-primary transition-colors cursor-pointer" href="#">Workshops</a>
-            <a className="text-sm font-semibold hover:text-primary transition-colors cursor-pointer" href="#">Instructors</a>
           </nav>
         </div>
         <div className="flex items-center gap-6">
@@ -26,16 +24,6 @@ const Header: React.FC = () => {
               className="w-full bg-[#f4f1f1] border-none rounded-lg pl-10 pr-4 py-2 text-sm focus:ring-1 focus:ring-accent-gold" 
               placeholder="Search courses..."
             />
-          </div>
-          <div className="flex items-center gap-3 border-l pl-6 border-[#e4dcde]">
-            <span className="material-symbols-outlined text-primary cursor-pointer hover:scale-110 transition-transform">shopping_bag</span>
-            <div className="h-8 w-8 rounded-full border-2 border-accent-gold overflow-hidden cursor-pointer hover:opacity-80 transition-opacity">
-              <img 
-                className="w-full h-full object-cover" 
-                src="https://picsum.photos/id/64/100/100" 
-                alt="User Profile" 
-              />
-            </div>
           </div>
         </div>
       </div>
